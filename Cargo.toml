@@ -1,0 +1,11 @@
+[package]
+name = "bind"
+version = "0.1.0"
+edition = "2024"
+publish = ["forgejo"]
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+dialoguer = { version = "0.12.0", features = ["fuzzy-select"] }
+libc = "0.2.191"
+owo-colors = { version = "4.4.2", features = ["supports-colors"] }
